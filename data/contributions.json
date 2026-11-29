@@ -1,49 +1,7 @@
 {
   "username": "Christopher-Doyle",
-  "fetched_at": "2026-11-28T23:42:03.775646Z",
+  "fetched_at": "2026-11-29T02:56:29.533458Z",
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0,
-      "active": false
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "level": 0,
-      "active": false
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0,
-      "active": false
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0,
-      "active": false
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0,
-      "active": false
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0,
-      "active": false
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0,
-      "active": false
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -2224,6 +2182,12 @@
     },
     {
       "date": "2026-11-28",
+      "count": 0,
+      "level": 0,
+      "active": false
+    },
+    {
+      "date": "2026-11-29",
       "count": 0,
       "level": 0,
       "active": false

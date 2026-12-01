@@ -1,6 +1,6 @@
 {
   "username": "Christopher-Doyle",
-  "fetched_at": "2026-12-01T10:39:05.497906Z",
+  "fetched_at": "2026-12-01T19:21:48.627592Z",
   "days": [
     {
       "date": "2025-11-30",
@@ -2057,7 +2057,7 @@
     {
       "date": "2026-11-07",
       "count": 16,
-      "level": 2,
+      "level": 1,
       "active": true
     },
     {
@@ -2093,19 +2093,19 @@
     {
       "date": "2026-11-13",
       "count": 20,
-      "level": 2,
+      "level": 1,
       "active": true
     },
     {
       "date": "2026-11-14",
       "count": 31,
-      "level": 3,
+      "level": 2,
       "active": true
     },
     {
       "date": "2026-11-15",
       "count": 30,
-      "level": 3,
+      "level": 2,
       "active": true
     },
     {
@@ -2123,7 +2123,7 @@
     {
       "date": "2026-11-18",
       "count": 15,
-      "level": 2,
+      "level": 1,
       "active": true
     },
     {
@@ -2195,25 +2195,25 @@
     {
       "date": "2026-11-30",
       "count": 51,
-      "level": 4,
+      "level": 3,
       "active": true
     },
     {
       "date": "2026-12-01",
-      "count": 59,
+      "count": 86,
       "level": 4,
       "active": true
     }
   ],
   "stats": {
-    "total": 308,
+    "total": 335,
     "counts_available": true,
     "active_days": 23,
     "current_streak": 2,
     "longest_streak": 4,
     "best_day": {
       "date": "2026-12-01",
-      "count": 59,
+      "count": 86,
       "level": 4,
       "active": true
     },
@@ -2280,13 +2280,13 @@
       },
       "2026-11": {
         "active_days": 11,
-        "intensity": 22,
+        "intensity": 16,
         "contributions": 214
       },
       "2026-12": {
         "active_days": 1,
         "intensity": 4,
-        "contributions": 59
+        "contributions": 86
       }
     },
     "weekday_active_days": [

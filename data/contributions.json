@@ -1,6 +1,6 @@
 {
   "username": "Christopher-Doyle",
-  "fetched_at": "2026-12-29T04:10:49.092554Z",
+  "fetched_at": "2026-12-29T12:36:07.240124Z",
   "days": [
     {
       "date": "2025-12-28",
@@ -1654,9 +1654,9 @@
     },
     {
       "date": "2026-09-29",
-      "count": 4,
-      "level": 1,
-      "active": true
+      "count": 0,
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-09-30",
@@ -1666,9 +1666,9 @@
     },
     {
       "date": "2026-10-01",
-      "count": 5,
-      "level": 1,
-      "active": true
+      "count": 0,
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-02",
@@ -1684,9 +1684,9 @@
     },
     {
       "date": "2026-10-04",
-      "count": 2,
-      "level": 1,
-      "active": true
+      "count": 0,
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-10-05",
@@ -1852,9 +1852,9 @@
     },
     {
       "date": "2026-11-01",
-      "count": 1,
-      "level": 1,
-      "active": true
+      "count": 0,
+      "level": 0,
+      "active": false
     },
     {
       "date": "2026-11-02",
@@ -2206,9 +2206,9 @@
     }
   ],
   "stats": {
-    "total": 658,
+    "total": 646,
     "counts_available": true,
-    "active_days": 26,
+    "active_days": 22,
     "current_streak": 1,
     "longest_streak": 4,
     "best_day": {
@@ -2264,19 +2264,19 @@
         "contributions": 1
       },
       "2026-09": {
-        "active_days": 1,
-        "intensity": 1,
-        "contributions": 4
+        "active_days": 0,
+        "intensity": 0,
+        "contributions": 0
       },
       "2026-10": {
-        "active_days": 5,
-        "intensity": 5,
-        "contributions": 25
+        "active_days": 3,
+        "intensity": 3,
+        "contributions": 18
       },
       "2026-11": {
-        "active_days": 11,
-        "intensity": 23,
-        "contributions": 214
+        "active_days": 10,
+        "intensity": 22,
+        "contributions": 213
       },
       "2026-12": {
         "active_days": 4,
@@ -2286,12 +2286,12 @@
     },
     "weekday_active_days": [
       3,
-      5,
+      4,
       3,
-      1,
+      0,
       4,
       4,
-      6
+      4
     ]
   }
 }
